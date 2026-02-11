@@ -1,0 +1,23 @@
+project:
+  type: website
+
+website:
+  title: "Tim McKinley"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Projects"
+        href: projects.qmd
+      - text: "Resume"
+        href: resume.qmd
+
+format:
+  html:
+    theme: darkly
+    css: styles.css
+    toc: false
+
+
+
+

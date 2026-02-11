@@ -1,0 +1,9 @@
+---
+title: "Resume"
+format: html
+---
+
+Below is my official resume, last updated December 2025.
+
+- [Download my resume (PDF)](TimResumeDecember2025.pdf)
+

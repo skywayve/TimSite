@@ -1,0 +1,79 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "Tim! That’s me. What do I wanna do? No clue! I’m an open book right now. I currently find myself most interested in mathematics, but I could end up doing just about anything in business or data analytics.\nMy Concentrations:\n\nMajors: Math, Economics, MIS\nMinor: Data Science\n\n\n\n\nLinkedIn: https://linkedin.com/in/tim-mckinley-64b5ba294\nEmail: tim_mckinley1@baylor.edu"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "This will be where I describe myself."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Home",
+    "section": "",
+    "text": "Tim! That’s me. What do I wanna do? No clue! I’m an open book right now. I currently find myself most interested in mathematics, but I could end up doing just about anything in business or data analytics.\nMy Concentrations:\n\nMajors: Math, Economics, MIS\nMinor: Data Science"
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Tim McKinley",
+    "section": "",
+    "text": "Project 1\nProject 2\nProject 3"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Home",
+    "section": "",
+    "text": "LinkedIn: https://linkedin.com/in/tim-mckinley-64b5ba294\nEmail: tim_mckinley1@baylor.edu"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "This is where I will list my projects."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "This is where I will put my contact information."
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Below is my official resume, last updated December 2025.\n\nDownload my resume (PDF)"
+  },
+  {
+    "objectID": "resume.html#quarto",
+    "href": "resume.html#quarto",
+    "title": "Resume",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "resume.html#running-code",
+    "href": "resume.html#running-code",
+    "title": "Resume",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "index.html#business-fellow-at-baylor-university",
+    "href": "index.html#business-fellow-at-baylor-university",
+    "title": "Home",
+    "section": "Business Fellow at Baylor University",
+    "text": "Business Fellow at Baylor University\n:::"
+  }
+]

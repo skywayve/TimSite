@@ -1,0 +1,29 @@
+---
+title: "Home"
+page-layout: full
+---
+
+::: {.columns .v-center}
+::: {.column width="18%"}
+![](TimPhoto.jpg){width=180 .rounded}
+:::
+
+::: {.column width="48%"}
+# Tim McKinley
+## Business Fellow at Baylor University
+:::
+
+
+## About Me
+Tim! That's me. What do I wanna do? No clue! I'm an open book right now. I currently find myself most interested in mathematics, but I could end up doing just about anything in business or data analytics.
+
+My Concentrations:
+
+- Majors: Math, Economics, MIS
+- Minor: Data Science
+
+
+## Contact
+- LinkedIn: <https://linkedin.com/in/tim-mckinley-64b5ba294>
+- Email: <tim_mckinley1@baylor.edu>
+
